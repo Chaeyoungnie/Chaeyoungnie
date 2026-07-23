@@ -107,26 +107,7 @@ Hey, I'm Chaeyoungnie! I like building small, focused web projects and experimen
 
 ## 📊 Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=Chaeyoungnie&show_icons=true&theme=tokyonight&bg_color=0B1E3F&title_color=8ECBEE&icon_color=8ECBEE&text_color=E8F4FC&border_color=1B4F91&hide_border=false" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaeyoungnie&layout=compact&theme=tokyonight&bg_color=0B1E3F&title_color=8ECBEE&text_color=E8F4FC&border_color=1B4F91&hide_border=false" width="38%" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Chaeyoungnie&theme=tokyonight&background=0B1E3F&stroke=1B4F91&ring=8ECBEE&fire=8ECBEE&currStreakLabel=8ECBEE&sideLabels=E8F4FC&dates=E8F4FC&hide_border=true" width="70%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chaeyoungnie&theme=react-dark&bg_color=0B1E3F&color=8ECBEE&line=8ECBEE&point=E8F4FC&area=true&hide_border=true" width="90%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🏔️ Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=Chaeyoungnie&theme=algolia&column=4&margin-w=10&margin-h=10&no-frame=true&title=Stars,Commits,PullRequest,Issues" width="90%"/>
+<img src="https://metrics.lecoq.io/Chaeyoungnie?template=classic&base=header,activity,community,repositories&plugin_isocalendar=1&plugin_isocalendar_duration=full-year&plugin_languages=1&plugin_languages_limit=8&plugin_habits=1&plugin_habits_charts_type=graph&config_theme=dark-blue&config_timezone=Asia/Manila" width="95%"/>
 
 </div>
 
