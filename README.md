@@ -67,41 +67,9 @@ Hey, I'm Chaeyoungnie! I like building small, focused web projects and experimen
 
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="4">
 
-<div align="center">
 
-## 📌 Pinned Projects
 
-</div>
 
-<table align="center">
-<tr>
-<td width="50%">
-
-<a href="https://github.com/Chaeyoungnie/GAD---WEBSITE">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Chaeyoungnie&repo=GAD---WEBSITE&theme=tokyonight&bg_color=0B1E3F&title_color=8ECBEE&icon_color=8ECBEE&text_color=E8F4FC&border_color=1B4F91&hide_border=false"/>
-</a>
-
-</td>
-<td width="50%">
-
-<a href="https://github.com/Chaeyoungnie/CHAT-BOT">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Chaeyoungnie&repo=CHAT-BOT&theme=tokyonight&bg_color=0B1E3F&title_color=8ECBEE&icon_color=8ECBEE&text_color=E8F4FC&border_color=1B4F91&hide_border=false"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" colspan="2" align="center">
-
-<a href="https://github.com/Chaeyoungnie/Hirasol">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Chaeyoungnie&repo=Hirasol&theme=tokyonight&bg_color=0B1E3F&title_color=8ECBEE&icon_color=8ECBEE&text_color=E8F4FC&border_color=1B4F91&hide_border=false" width="60%"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 <div align="center">
 
