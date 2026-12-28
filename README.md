@@ -38,7 +38,7 @@
 
 ### 🧊 About me
 
-Hey, I'm Chaeyoungnie! I like building small, focused web projects and experimenting with different stacks — from JavaScript on the front end to Python behind the scenes. Currently working on a mix of client work and personal tools.
+Hey, I'm Chaeyoungnie! I Work at DSWD as Computer Programmer III, I like building small, focused web projects and experimenting with different stacks — from JavaScript on the front end to Python behind the scenes. Currently working on a mix of client work and personal tools.
 
 - 🌐 Building **GAD---WEBSITE**, a website for DSWD
 - 🤖 Developing **CHAT-BOT**, a conversational bot in Python
