@@ -75,7 +75,7 @@ Hey, I'm Chaeyoungnie! I Work at DSWD as Computer Programmer III, I like buildin
 
 ## 📊 Statistics
 
-<img src="https://metrics.lecoq.io/Chaeyoungnie?template=classic&base=header,activity,community,repositories&plugin_isocalendar=1&plugin_isocalendar_duration=full-year&plugin_languages=1&plugin_languages_limit=8&plugin_habits=1&plugin_habits_charts_type=graph&config_theme=dark-blue&config_timezone=Asia/Manila" width="95%"/>
+<img src="./github-metrics.svg" width="95%" alt="GitHub metrics"/>
 
 </div>
 
