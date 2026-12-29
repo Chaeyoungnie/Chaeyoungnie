@@ -18,9 +18,17 @@ jobs:
           filename: github-metrics.svg
           template: classic
           base: ""
-          plugin_languages: yes
-          plugin_languages_limit: 8
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          config_order: languages, isocalendar
           config_timezone: Asia/Manila
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Make the SVG scalable
+        run: |
+          sed -i -E '1s/width="480" height="([0-9]+)"/viewBox="0 0 480 \1" width="480" height="\1"/' github-metrics.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git commit -am "Make metrics SVG scalable" && git push)
