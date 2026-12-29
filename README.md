@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?/type=waving&color=0:0B1E3F,50:1B4F91,100:8ECBEE&height=220&section=header&text=Welcome%20to%20Chaeyoungnie's%20Github&fontSize=36&fontColor=E8F4FC&animation=fadeIn&fontAlignY=35&desc=Building%20quiet%20things%20in%20the%20snow%20%E2%9D%84%EF%B8%8F&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E3F,50:1B4F91,100:8ECBEE&height=220&section=header&text=Welcome%20to%20Chaeyoungnie's%20Github&fontSize=36&fontColor=E8F4FC&animation=fadeIn&fontAlignY=35&desc=Building%20quiet%20things%20in%20the%20snow%20%E2%9D%84%EF%B8%8F&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/Chaeyoungnie">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8ECBEE&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Chaeyoungnie+%E2%9D%84%EF%B8%8F;he%2Fhim;Building+GAD+---+Website+for+DSWD;Training+CHAT-BOT+in+Python;Shipping+Hirasol+with+React+%2B+Vite" alt="Typing SVG" />
