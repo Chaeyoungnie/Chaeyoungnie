@@ -26,9 +26,9 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
 
-      - name: Make the SVG scalable
+      - name: Add Christmas snow theme
         run: |
-          sed -i -E '1s/width="480" height="([0-9]+)"/viewBox="0 0 480 \1" width="480" height="\1"/' github-metrics.svg
+          python3 .github/snow.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --quiet || (git commit -am "Make metrics SVG scalable" && git push)
+          git diff --quiet || (git commit -am "Add snow theme to metrics" && git push)
